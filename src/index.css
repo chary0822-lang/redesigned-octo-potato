@@ -1,0 +1,107 @@
+:root {
+  /* Color Palette - The Deep Blue Adventure */
+  --color-primary: #0a192f; /* Deep Navy */
+  --color-secondary: #0e2a47; /* Dark Blue */
+  --color-accent: #ff7f50; /* Vibrant Orange for CTA */
+  --color-accent-hover: #ff6347; /* Hover Orange */
+  --color-text-main: #ffffff; /* White text on dark */
+  --color-text-muted: #8892b0; /* Light blue-gray for secondary text */
+  --color-background: #0f2744; /* Dark blue for main bg, a bit lighter than before */
+  --color-surface: rgba(10, 25, 47, 0.7); /* Glassmorphism surface */
+  --color-cyan: #64ffda; /* Cyan accent for links/highlights */
+
+  --font-family-main: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+}
+
+@keyframes oceanBackground {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+input, textarea {
+  caret-color: #000; /* Ensure Cursor/Caret is visible on white background */
+}
+
+body {
+  font-family: var(--font-family-main);
+  background: linear-gradient(-45deg, #0f2744, #0a192f, #1e3a5f, #071f3b);
+  background-size: 400% 400%;
+  animation: oceanBackground 20s ease infinite;
+  color: var(--color-text-main);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+a:hover {
+  color: var(--color-accent);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  margin-bottom: 1rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+/* Base App Layout */
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Glassmorphism Utilities */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  border-radius: 12px;
+  color: var(--color-primary);
+}
+
+/* Button Utilities */
+.btn {
+  display: inline-block;
+  padding: 0.8rem 1.5rem;
+  border-radius: 2rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+  font-size: 1rem;
+}
+
+.btn-primary {
+  background-color: var(--color-primary);
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background-color: var(--color-primary-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(14, 165, 233, 0.3);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.8s ease-out forwards;
+}
