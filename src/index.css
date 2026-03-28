@@ -26,7 +26,13 @@
 }
 
 input, textarea {
-  caret-color: #000; /* Ensure Cursor/Caret is visible on white background */
+  caret-color: var(--color-primary); 
+  color: var(--color-primary);
+}
+
+input::placeholder, textarea::placeholder {
+  color: #6495ed; /* 薄い青色 (Cornflower Blue) */
+  opacity: 1;
 }
 
 body {

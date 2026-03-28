@@ -4,12 +4,6 @@ import { Video, Plus, Youtube } from 'lucide-react';
 const Videos = () => {
   const [videos, setVideos] = useState([
     {
-      id: 1,
-      title: '平戸釣り紀行',
-      description: '',
-      youtubeId: 'fvURE3EMGtU'
-    },
-    {
       id: 2,
       title: '最近の釣果動画',
       description: '提供いただいたYouTube動画です',
@@ -74,7 +68,7 @@ const Videos = () => {
             </div>
             <div style={{ padding: '1.5rem', flex: 1, display: 'flex', flexDirection: 'column' }}>
               <h3 style={{ fontSize: '1.25rem', marginBottom: '0.75rem', color: 'var(--color-primary)' }}>{video.title}</h3>
-              <p style={{ color: '#555', fontSize: '0.95rem', lineHeight: '1.5', flex: 1 }}>
+              <p style={{ color: 'inherit', fontSize: '0.95rem', lineHeight: '1.5', flex: 1 }}>
                 {video.description}
               </p>
             </div>

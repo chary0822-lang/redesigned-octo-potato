@@ -45,7 +45,7 @@ const Home = () => {
               <span className="date">2026.03.14</span>
             </div>
             <h3 className="catch-title">自己記録更新！最高の仲間と釣り上げた大物</h3>
-            <p className="catch-snippet" style={{ color: 'black', fontWeight: 'bold' }}>
+            <p className="catch-snippet" style={{ color: 'inherit', fontWeight: 'bold' }}>
               朝一のポイントで強烈なアタリ。仲間からの声援を受けながら、20分の格闘の末に上がってきたのは...！
             </p>
             <a href="/archive" className="read-more">

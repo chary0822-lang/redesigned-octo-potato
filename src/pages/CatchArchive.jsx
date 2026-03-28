@@ -12,10 +12,10 @@ const CatchArchive = () => {
   return (
     <div className="page-container animate-fade-in" style={{ padding: '4rem 2rem', maxWidth: '1200px', margin: '0 auto' }}>
       <div style={{ textAlign: 'center', marginBottom: '3rem' }}>
-        <h1 style={{ fontSize: '2.5rem', marginBottom: '0.5rem', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '0.5rem', color: 'black' }}>
+        <h1 style={{ fontSize: '2.5rem', marginBottom: '0.5rem', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '0.5rem', color: 'white' }}>
           <Camera size={32} /> 釣果録 (Catch Archive)
         </h1>
-        <p style={{ color: 'black' }}>みんなの記憶に残る一尾を記録するギャラリー</p>
+        <p style={{ color: 'var(--color-text-muted)' }}>みんなの記憶に残る一尾を記録するギャラリー</p>
       </div>
 
       <div style={{ 
