@@ -97,7 +97,7 @@ const RigInfo = () => {
 
         {newRigImage && (
           <div style={{ position: 'relative', display: 'inline-block', marginBottom: '1rem' }}>
-            <img src={newRigImage} alt="Preview" style={{ maxWidth: '200px', maxHeight: '200px', borderRadius: '8px', border: '1px solid rgba(0,0,0,0.1)' }} />
+            <img src={newRigImage} alt="Preview" style={{ maxWidth: '200px', maxHeight: '200px', borderRadius: '8px', border: '1px solid rgba(0,0,0,0.1)', objectFit: 'contain', backgroundColor: 'rgba(0,0,0,0.1)' }} />
             <button 
               onClick={() => setNewRigImage(null)}
               style={{ position: 'absolute', top: '-10px', right: '-10px', background: 'red', color: 'white', borderRadius: '50%', padding: '0.2rem', border: 'none', cursor: 'pointer' }}
@@ -122,7 +122,7 @@ const RigInfo = () => {
         {rigs.map(rig => (
           <div key={rig.id} className="glass-panel" style={{ overflow: 'hidden', display: 'flex', flexDirection: 'column' }}>
             {rig.imageUrl && (
-              <img src={rig.imageUrl} alt={rig.title} style={{ width: '100%', height: '200px', objectFit: 'cover' }} />
+              <img src={rig.imageUrl} alt={rig.title} style={{ width: '100%', height: '200px', objectFit: 'contain', backgroundColor: 'rgba(0,0,0,0.2)' }} />
             )}
             <div style={{ padding: '1.5rem', flex: 1, display: 'flex', flexDirection: 'column' }}>
               <span style={{ color: 'var(--color-primary)', fontSize: '0.85rem', fontWeight: 'bold', marginBottom: '0.5rem', textTransform: 'uppercase' }}>
